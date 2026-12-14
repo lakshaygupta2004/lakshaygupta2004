@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 216" role="img" aria-labelledby="title desc">
+  <title id="title">Three tracks. One workbench.</title>
+  <desc id="desc">Interfaces connect design, motion, and interaction. Products connect APIs, data, and deployment. Agent workflows connect context, tools, and human review.</desc>
+  <style>
+    text { font-family: monospace; letter-spacing: 0; }
+    .packet { animation: travel 6s linear infinite; }
+    .product { animation-delay: -2s; }
+    .agent { animation-delay: -4s; }
+    @keyframes travel { from { transform: translateX(0); } to { transform: translateX(480px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .packet { animation: none; }
+    }
+  </style>
+  <rect width="1000" height="216" fill="#141819" />
+  <g font-size="20" font-weight="bold">
+    <text x="28" y="40" fill="#D7FF3F">01 / INTERFACES</text>
+    <text x="28" y="106" fill="#5CE1E6">02 / PRODUCTS</text>
+    <text x="28" y="172" fill="#FF8D79">03 / AGENTS</text>
+  </g>
+  <g font-size="16" fill="#C8D0C9">
+    <text x="300" y="32">DESIGN</text><text x="542" y="32">MOTION</text><text x="778" y="32">INTERACTION</text>
+    <text x="300" y="98">APIs</text><text x="542" y="98">DATA</text><text x="778" y="98">DEPLOYMENT</text>
+    <text x="300" y="164">CONTEXT</text><text x="542" y="164">TOOLS</text><text x="778" y="164">HUMAN REVIEW</text>
+  </g>
+  <g stroke="#384442" stroke-width="2">
+    <path d="M300 51H920M300 117H920M300 183H920" />
+  </g>
+  <g fill="#384442">
+    <path d="M300 45h12v12h-12zM542 45h12v12h-12zM778 45h12v12h-12z" />
+    <path d="M300 111h12v12h-12zM542 111h12v12h-12zM778 111h12v12h-12z" />
+    <path d="M300 177h12v12h-12zM542 177h12v12h-12zM778 177h12v12h-12z" />
+  </g>
+  <rect class="packet" x="300" y="45" width="12" height="12" fill="#D7FF3F" />
+  <rect class="packet product" x="300" y="111" width="12" height="12" fill="#5CE1E6" />
+  <rect class="packet agent" x="300" y="177" width="12" height="12" fill="#FF8D79" />
+</svg>

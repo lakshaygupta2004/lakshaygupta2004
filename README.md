@@ -1,85 +1,132 @@
-<!-- Banner -->
+<a href="https://lakshay-gupta-personal-portfolio.vercel.app/"><img src="assets/profile-header.png" width="100%" alt="Lakshay Gupta's developer workbench: full-stack engineering, creative web, and applied AI." /></a>
+
+<p align="center"><strong>Part engineer. Part creative coder. Always building.</strong><br />I connect expressive interfaces, useful systems, and thoughtful AI.</p>
+
+<p align="center"><a href="#the-workbench">The Workbench</a> &nbsp; / &nbsp; <a href="#the-toolbox">The Toolbox</a> &nbsp; / &nbsp; <a href="#the-commit-trail">The Commit Trail</a> &nbsp; / &nbsp; <a href="#your-idea-next">Your Idea Next?</a></p>
+
+<p align="center"><img src="assets/build-loop.svg" width="100%" alt="Three connected engineering tracks: interfaces, full-stack products, and human-reviewed agent workflows." /></p>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Lakshay%20Gupta&fontSize=50&fontAlignY=35&desc=MERN%20Stack%20Developer%20%7C%20Creative%20Dev%20%7C%20AI%20Explorer&descAlignY=55&descAlign=50" />
+  <a href="https://lakshay-gupta-personal-portfolio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-DFFF00?style=for-the-badge&amp;logo=vercel&amp;logoColor=171A18" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/lakshay--gupta"><img src="https://img.shields.io/badge/LINKEDIN-72E3F5?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:laksh8403@gmail.com"><img src="https://img.shields.io/badge/EMAIL-FF8D79?style=for-the-badge&amp;logo=gmail&amp;logoColor=171A18" alt="Email" /></a>
+  <a href="https://leetcode.com/u/lakshay_gupta_"><img src="https://img.shields.io/badge/LEETCODE-ECEFE8?style=for-the-badge&amp;logo=leetcode&amp;logoColor=171A18" alt="LeetCode" /></a>
 </p>
 
----
+<p align="center"><sub>BASED IN INDIA &middot; OPEN TO CREATIVE COLLABORATION</sub></p>
 
-# 💫 About Me:
-- 👋 Hi, I’m **Lakshay** — a passionate **MERN Stack Developer**  
-- 💡 Love building **creative, interactive & Awwwards-worthy websites**  
-- 🎨 Skilled in **GSAP animations, 3D Web (Three.js), modern UI/UX**  
-- 🤖 Exploring **AI integrations** to craft smart digital experiences  
-- 🌐 Open to **collaboration & innovative projects**  
-- 📍 Based in **India**, dreaming globally 🌎  
+## Hello, I'm Lakshay.
 
----
+I like the part where an idea becomes something you can actually use. Sometimes that's a 3D product experience. Sometimes it's a file-sharing app. Lately, it's a six-agent workflow that keeps evidence and human review in the loop.
 
-# 🌐 Connect With Me:
+**My through line:** build experiences, not just websites.
+
+## The Workbench
+
+Four builds. Four different problems to solve.
+
+<details open>
+<summary><strong>01 / AEROTEST OPS</strong> &nbsp; Requirements into reviewable evidence</summary>
+
+[![AEROTEST OPS: six-agent test operations](assets/aerotest.png)](https://github.com/lakshaygupta2004/AEROTEST-OPS)
+
+**The problem:** requirements, test cases, execution records, and defect decisions need a clear connection.
+
+**The build:** six agents connect those stages with traceability, evidence reporting, and human-reviewed defects. The public demo uses **synthetic replay**, not live production execution.
+
+`Python` `Flask` `LangGraph` `Selenium` `pytest`
+
+[Explore project](https://aerotest-ops.vercel.app/) &middot; [Source code](https://github.com/lakshaygupta2004/AEROTEST-OPS)
+
+</details>
+
+<details>
+<summary><strong>02 / StoreIT</strong> &nbsp; A place for every file</summary>
+
+[![StoreIT: storage management and file sharing](assets/storeit.png)](https://github.com/lakshaygupta2004/StoreIT)
+
+**The problem:** uploading files is only the start. Finding, organizing, and sharing them should feel just as straightforward.
+
+**The build:** a full-stack file manager with authentication, uploads, search, sorting, sharing, and a storage dashboard.
+
+`Next.js` `TypeScript` `Appwrite` `Tailwind CSS`
+
+[Live app](https://store-it-blond-ten.vercel.app/) &middot; [Source code](https://github.com/lakshaygupta2004/StoreIT)
+
+</details>
+
+<details>
+<summary><strong>03 / Drink Prime</strong> &nbsp; Products in a different dimension</summary>
+
+[![Drink Prime: an interactive 3D product reimagination](assets/prime.png)](https://github.com/lakshaygupta2004/Drink-Prime)
+
+**The idea:** explore a product through movement and depth, rather than a static product grid.
+
+**The build:** a creative reimagination combining interactive 3D, scroll-linked animation, and responsive carousels.
+
+`React` `React Three Fiber` `Three.js` `GSAP` `SCSS`
+
+[Live experience](https://drink-prime-reimagined.vercel.app/) &middot; [Source code](https://github.com/lakshaygupta2004/Drink-Prime)
+
+</details>
+
+<details>
+<summary><strong>04 / AI Chat</strong> &nbsp; Conversations with context</summary>
+
+[![AI Chat: a real-time conversational application](assets/aichat.png)](https://github.com/lakshaygupta2004/Chat-GPT)
+
+**The idea:** bring real-time communication and contextual memory into one conversational interface.
+
+**The build:** a ChatGPT-inspired application with authentication, real-time messaging, and vector-backed memory.
+
+`MongoDB` `Express` `React` `Node.js` `Socket.IO` `Pinecone`
+
+[Explore source](https://github.com/lakshaygupta2004/Chat-GPT)
+
+</details>
+
+<p align="center"><a href="https://github.com/lakshaygupta2004/Portfolio-Design">3D Portfolio</a> &middot; <a href="https://github.com/lakshaygupta2004/HeAR-AI">HeAR</a> &middot; <a href="https://github.com/lakshaygupta2004?tab=repositories">Explore all repositories</a></p>
+
+## The Toolbox
+
+**Interfaces & Creative Web**
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,tailwind,threejs&amp;theme=dark" height="44" alt="JavaScript, TypeScript, React, Next.js, Redux, Tailwind CSS, Three.js" />
+
+GSAP &middot; React Three Fiber &middot; WebGL &middot; Responsive UI
+
+**Backend & Data**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis,firebase,appwrite&amp;theme=dark" height="44" alt="Node.js, Express, MongoDB, PostgreSQL, Redis, Firebase, Appwrite" />
+
+REST APIs &middot; Socket.IO &middot; JWT &middot; Pinecone
+
+**AI & Automation**
+
+<img src="https://skillicons.dev/icons?i=python,flask,selenium&amp;theme=dark" height="44" alt="Python, Flask, Selenium" />
+
+LangGraph &middot; LLM integrations &middot; pytest &middot; Human-reviewed workflows
+
+**Cloud & Workflow**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,netlify,aws,azure&amp;theme=dark" height="44" alt="Git, GitHub, Docker, Vercel, Netlify, AWS, Azure" />
+
+Render &middot; Deployment &middot; Version control
+
+## The Commit Trail
+
 <p align="center">
-  <a href="https://linkedin.com/in/lakshay--gupta"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://x.com/Lakshay2709"><img src="https://img.shields.io/badge/Twitter-%23000000.svg?&style=for-the-badge&logo=X&logoColor=white" /></a>
-  <a href="https://instagram.com/heyy__lakshay"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="mailto:laksh8403@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?&style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/lakshaygupta2004?tab=overview"><img src="https://github-readme-streak-stats.herokuapp.com/?user=lakshaygupta2004&amp;hide_border=true&amp;background=0D1117&amp;stroke=30363D&amp;ring=DFFF00&amp;fire=FF8D79&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=DFFF00&amp;sideLabels=9DA7B3&amp;dates=9DA7B3" width="600" alt="Lakshay Gupta's GitHub contribution streak" /></a>
 </p>
 
----
-
-# 💻 Tech Stack:
-**Frontend:**  
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-%23323330.svg?style=for-the-badge&logo=greensock&logoColor=88CE02)
-![Three.js](https://img.shields.io/badge/three.js-black?style=for-the-badge&logo=three.js&logoColor=white)
-
-**Backend:**  
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-
-**Database:**  
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-
-**DevOps & Cloud:**  
-![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=00C7B7)
-![Render](https://img.shields.io/badge/Render-%23430098.svg?style=for-the-badge&logo=render&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-%230072C6.svg?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-
----
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=lakshaygupta2004&theme=onedark&no-frame=false&no-bg=false&margin-w=4)
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=lakshaygupta2004&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=lakshaygupta2004&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
-
----
-
-
-# 🎯 Fun Facts:
-- 🌍 Love mixing **tech + creativity**  
-- 🕹 Can spend hours experimenting with animations  
-- 🎵 Code flows better with **lo-fi beats**  
-- ⚡ Motto: _"Build experiences, not just websites"_  
-
----
-
-<!-- Snake Animation -->
-<div align="center">
-    
-  ![snake gif](https://github.com/lakshaygupta2004/lakshaygupta2004/blob/output/github-snake-dark.svg)
-</div>
-
-<!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
+  <img src="https://raw.githubusercontent.com/lakshaygupta2004/lakshaygupta2004/output/github-snake-dark.svg" width="100%" alt="Animated GitHub contribution history" />
 </p>
 
+## Your Idea Next?
+
+Let's build a full-stack product, an expressive web experience, or an AI tool people can actually use.
+
+**[Start a conversation](mailto:laksh8403@gmail.com)** &middot; [LinkedIn](https://www.linkedin.com/in/lakshay--gupta) &middot; [X](https://x.com/Lakshay2709) &middot; [Instagram](https://www.instagram.com/heyy__lakshay)
+
+<p align="center"><sub>GOOD IDEAS DESERVE A WORKING VERSION.</sub></p>
