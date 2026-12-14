@@ -87,6 +87,16 @@ Four builds. Four different problems to solve.
 
 <p align="center"><a href="https://github.com/lakshaygupta2004/Portfolio-Design">3D Portfolio</a> &middot; <a href="https://github.com/lakshaygupta2004/HeAR-AI">HeAR</a> &middot; <a href="https://github.com/lakshaygupta2004?tab=repositories">Explore all repositories</a></p>
 
+### More projects
+
+| Project | Focus |
+| --- | --- |
+| [DevJAM](https://github.com/lakshaygupta2004/DevJAM) | Real-time collaborative coding and whiteboard |
+| [Nexli](https://github.com/lakshaygupta2004/Nexli---Your-next-link-to-seamless-teamwork) | Team collaboration |
+| [Gemini Recipe Assistant](https://github.com/lakshaygupta2004/buildwithgemini-recipe-assistant) | AI recipe assistant |
+| [Zentry](https://github.com/lakshaygupta2004/Zentry) · [K72](https://github.com/lakshaygupta2004/K72) · [Tesla](https://github.com/lakshaygupta2004/Tesla) | Creative web projects |
+| [Striver A2Z DSA Sheet](https://github.com/lakshaygupta2004/Striver-A2Z-DSA-Sheet) | Algorithms and problem-solving practice |
+
 ## The Toolbox
 
 **Interfaces & Creative Web**
